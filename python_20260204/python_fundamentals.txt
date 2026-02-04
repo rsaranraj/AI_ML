@@ -1,0 +1,9 @@
+python fundamentals:
+====================
+Turn Numbers into Insights with python
+Use python to Analyse Data and Automate solutions
+
+1.Work with numbers,strings and logical expressions
+2.Automate tasks using if-else conditions and loops
+3.Organise data with lists,dictionaries, and tuples
+4.Debug efficiently to fix errors and refi your code.
